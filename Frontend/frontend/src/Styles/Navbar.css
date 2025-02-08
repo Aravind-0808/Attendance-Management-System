@@ -1,0 +1,43 @@
+.custom-navbar {
+    padding: 12px 40px !important;
+    background-color: white !important;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+  }
+  
+  .brand {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #2c3e50 !important;
+    transition: color 0.3s ease-in-out;
+  }
+  
+  .brand:hover {
+    color: #007bff !important;
+  }
+  
+  .nav-link {
+    font-size: 18px !important;
+    margin-right: 15px;
+    font-weight: 500;
+    color: #2c3e50 !important;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .nav-link:hover {
+    color: #007bff !important;
+    transform: scale(1.05);
+  }
+  
+  .logout-btn {
+    font-weight: bold;
+    color: #dc3545 !important;
+    border-radius: 5px;
+    padding: 5px 12px;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .logout-btn:hover {
+    background-color: #dc3545 !important;
+    color: white !important;
+  }
+  

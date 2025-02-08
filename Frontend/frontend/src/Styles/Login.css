@@ -1,0 +1,61 @@
+.container-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-image: url('../Assets/image.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.login-form {
+    width: 600px; 
+    padding: 30px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.15); 
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px); 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
+}
+
+.login-form h2 {
+    color: white;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+label {
+    color: rgba(0, 0, 0, 0.616);
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.3); 
+    color: white;
+    outline: none;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.login-btn {
+    width: 100%;
+    padding: 10px !important;
+    border: none !important;
+    border-radius: 5px !important;
+    background: rgba(255, 255, 255, 0.4) !important;
+    color: rgba(0, 0, 0, 0.616) !important;
+    font-weight: bold !important;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: rgba(255, 255, 255, 0.6);
+}
